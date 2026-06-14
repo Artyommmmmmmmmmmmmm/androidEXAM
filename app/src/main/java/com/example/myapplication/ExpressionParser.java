@@ -45,6 +45,7 @@ public class ExpressionParser {
             else { // Оператор + - * /
                 // Обработка унарного минуса/плюса
                 if ((token.equals("-") || token.equals("+")) &&
+
                         (lastToken == null || lastToken.equals("(") || isOperator(lastToken))) {
                     // Если это унарный минус - добавляем 0 перед ним
                     output.add("0");

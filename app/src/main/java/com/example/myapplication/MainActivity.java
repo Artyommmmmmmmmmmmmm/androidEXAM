@@ -93,7 +93,6 @@ public class MainActivity extends AppCompatActivity {
         drawer.addDrawerListener(toggle);
         toggle.syncState();
 
-        listView = findViewById(R.id.listView);
         ArrayList<ListItem> items = new ArrayList<>();
         ItemAdapter adapter = new ItemAdapter(items);
         new Thread(() -> {
